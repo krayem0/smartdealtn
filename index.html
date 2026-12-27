@@ -62,6 +62,7 @@ header{position:sticky;top:0;z-index:30;background:#111;color:#fff}
 .card .cb{display:flex;flex-direction:column;gap:4px;padding:10px 12px 12px;flex:1}
 .card h3{margin:0;font-size:16px;line-height:1.35;font-weight:600}
 .card .pr{font-size:20px;font-weight:700}
+.was{color:var(--mut);font-weight:500;font-size:.8em}
 .card .dl{font-size:13px;color:var(--mut)}
 .card .dl.free{color:var(--ok);font-weight:600}
 .card .cod{font-size:13px;font-weight:600;color:#141414}
@@ -205,7 +206,11 @@ ar:{cur:'د.ت',lng:'FR',lngAl:'Version française',callAl:'كلّمنا',top:'L
   shv:{name:'Lady Shaver 4 في 1 للنسا',tag:'التوصيل بلاش',
    alts:['إعلان Lady Shaver 4 في 1 بـ 45 د.ت والتوصيل بلاش'],
    desc:'ماكينة صغيرة للنسا: تنحّي الشعر من الساقين والإبطين والمناطق الحسّاسة، وتحدّد بيها الحواجب.',
-   feat:[['4 في 1','الساقين، الإبطين، الحواجب والمناطق الحسّاسة'],['شحن سريع','تتشارجا بالخف'],['ساهلة في الاستعمال','تخدم بيها وحدك في الدار'],['التوصيل بلاش','لكل الولايات']]}}},
+   feat:[['4 في 1','الساقين، الإبطين، الحواجب والمناطق الحسّاسة'],['شحن سريع','تتشارجا بالخف'],['ساهلة في الاستعمال','تخدم بيها وحدك في الدار'],['التوصيل بلاش','لكل الولايات']]},
+  hp:{name:'وسادة تدليك حراري للكرش',tag:'PROMO 28 د.ت',
+   alts:['الوسادة الوردية بالشاشة متاعها','الوسادة ملبوسة على الكرش بالسمطة','الوسادة من الجنب','الوسادة والسمطة'],
+   desc:'سخانة ومساج في وسادة وحدة: تلبسها على كرشك بالسمطة، تدفّي وتعمل مساج، وتنجم تتحرّك بيها عادي في الدار.',
+   feat:[['سخانة','3 درجات متاع حرارة'],['مساج','4 أنواع متاع مساج'],['تتلبس بالسمطة','على الكرش، وتتحرّك بيها عادي'],['شاشة صغيرة','تشوف عليها الدرجة اللي مختارها']]}}},
 fr:{cur:'DT',lng:'ع',lngAl:'النسخة بالعربي',callAl:'Appelez-nous',top:'Livraison express partout en Tunisie · 48h max',
  slogan:'De bons produits à prix clairs, livrés chez vous. Vous payez à la réception.',
  perks:[['cash','Paiement à la réception'],['eye','Vérifiez avant de payer'],['truck','Les 24 gouvernorats']],
@@ -228,16 +233,21 @@ fr:{cur:'DT',lng:'ع',lngAl:'النسخة بالعربي',callAl:'Appelez-nous',
   shv:{name:'Lady Shaver 4 en 1',tag:'Livraison offerte',
    alts:['Affiche de la Lady Shaver 4 en 1 à 45 DT, livraison offerte'],
    desc:'Un petit rasoir pour femme : jambes, aisselles et zones sensibles, et il dessine aussi les sourcils.',
-   feat:[['4 en 1','Jambes, aisselles, sourcils et zones sensibles'],['Charge rapide','Se recharge vite'],['Facile à utiliser','À la maison, en toute autonomie'],['Livraison offerte','Dans les 24 gouvernorats']]}}}
+   feat:[['4 en 1','Jambes, aisselles, sourcils et zones sensibles'],['Charge rapide','Se recharge vite'],['Facile à utiliser','À la maison, en toute autonomie'],['Livraison offerte','Dans les 24 gouvernorats']]},
+  hp:{name:'Ceinture chauffante de massage',tag:'PROMO 28 DT',
+   alts:['La ceinture rose avec son écran','La ceinture portée sur le ventre','La ceinture de côté','La ceinture et sa sangle'],
+   desc:'Chaleur et massage dans une seule ceinture : elle se porte sur le ventre avec sa sangle, chauffe et masse, et vous bougez librement.',
+   feat:[['Chaleur','3 niveaux'],['Massage','4 modes'],['Avec sangle','Sur le ventre, vous bougez librement'],['Petit écran','Pour voir le niveau choisi']]}}}
 };
 const PR={
  cam:{page:'camera',img:'assets/cam-poster-sm.jpg',ship:8,def:3,
   media:['assets/cam-poster.jpg','assets/cam-red.jpg','assets/cam-light.jpg','assets/cam-front.jpg','assets/cam-battery.jpg','assets/cam-box.jpg'],
   offers:[{q:1,p:30},{q:2,p:55},{q:3,p:85},{q:4,p:100,best:1}]},
- shv:{page:'shaver',img:'assets/shaver-poster-sm.jpg',ship:0,def:0,media:['assets/shaver-poster.jpg'],offers:[{q:1,p:45}]}
+ shv:{page:'shaver',img:'assets/shaver-poster-sm.jpg',ship:0,def:0,media:['assets/shaver-poster.jpg'],offers:[{q:1,p:45}]},
+ hp:{page:'heat',img:'assets/heat-sm.jpg',ship:8,def:0,was:38,media:['assets/heat-1.jpg','assets/heat-2.jpg','assets/heat-3.jpg','assets/heat-4.jpg'],offers:[{q:1,p:28}]}
 };
-const PID={camera:'cam',shaver:'shv'};
-const SEL={cam:3,shv:0};
+const PID={camera:'cam',shaver:'shv',heat:'hp'};
+const SEL={cam:3,shv:0,hp:0};
 const IC={truck:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',check:'<path d="m5 12 5 5 9-10"/>',arrow:'<path d="m9 6 6 6-6 6"/>',phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/>',shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'};
 const ic=(n,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
 let lang='ar';
@@ -259,7 +269,7 @@ const shell=()=>{const t=T(),h=document.documentElement;h.lang=lang;h.dir=lang==
 
 const faqHTML=()=>`<div class="faq">${T().faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
 const card=id=>{const t=T(),P=PR[id],x=t.p[id];return `<a class="card" href="#${P.page}"><div class="im"><img src="${P.img}" alt="${x.name}" loading="lazy"><span class="tag${P.ship?'':' free'}">${x.tag}</span></div>
-<div class="cb"><h3>${x.name}</h3><div class="pr">${dt(P.offers[0].p)}</div><div class="dl${P.ship?'':' free'}">${t.ship(P.ship)}</div><div class="cod">${t.cod}</div><div class="go"><span>${t.orderBtn}</span></div></div></a>`};
+<div class="cb"><h3>${x.name}</h3><div class="pr">${P.was?`<s class="was">${dt(P.was)}</s> `:''}${dt(P.offers[0].p)}</div><div class="dl${P.ship?'':' free'}">${t.ship(P.ship)}</div><div class="cod">${t.cod}</div><div class="go"><span>${t.orderBtn}</span></div></div></a>`};
 
 const sumHTML=(p,sh)=>{const t=T(),m=t.sum;return `<div><span>${m[0]}</span><span>${dt(p)}</span></div><div><span>${m[1]}</span><span${sh?'':' class="fr"'}>${sh?dt(sh):t.free}</span></div><div class="tot"><span>${m[2]}</span><span>${dt(p+sh)}</span></div>`};
 
@@ -275,7 +285,7 @@ prod(id){const t=T(),P=PR[id],x=t.p[id],f=t.f,sel=SEL[id],o=P.offers[sel],multi=
 <div class="pp"><div class="gal"><div class="slides" id="sl" tabindex="0" aria-label="${x.name}">${P.media.map((m,i)=>`<div><img src="${m}" alt="${x.alts[i]||''}"${i?' loading="lazy"':''}></div>`).join('')}</div>
 ${P.media.length>1?`<div class="dots">${P.media.map((m,i)=>`<button type="button" data-i="${i}" class="${i?'':'on'}" aria-label="${x.alts[i]||i+1}"></button>`).join('')}</div>`:''}</div>
 <div class="pi"><h1>${x.name}</h1>
-<div class="price"><b id="pp">${dt(o.p)}</b>${multi?`<span id="pq">${t.offT[sel]}</span>`:''}</div>
+<div class="price">${P.was?`<s class="was">${dt(P.was)}</s>`:''}<b id="pp">${dt(o.p)}</b>${multi?`<span id="pq">${t.offT[sel]}</span>`:''}</div>
 <div class="pills"><span class="ship${P.ship?'':' free'}">${ic('truck')}${t.ship(P.ship)}</span><span class="ship cod">${ic('cash')}${t.cod}</span></div>
 <p>${x.desc}</p>
 ${multi?`<h2 class="h3">${t.pick}</h2><div class="offers" id="ofs" role="radiogroup" aria-label="${t.pick}">${P.offers.map((v,k)=>{const sv=full(v.q)-v.p;return `<label class="of${k===sel?' on':''}">${v.best?`<span class="best">${t.best}</span>`:''}<input type="radio" name="o" value="${k}"${k===sel?' checked':''}><span class="t">${t.offT[k]}${sv>0?`<small>${t.save} ${dt(sv)}</small>`:''}</span><span class="p">${dt(v.p)}${sv>0?`<s>${dt(full(v.q))}</s>`:''}</span></label>`}).join('')}</div>`:''}
