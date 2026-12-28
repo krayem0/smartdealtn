@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Smart Deal TN</title>
 <meta name="theme-color" content="#111111">
+<meta name="description" content="Smart Deal TN: منتوجات بسوم واضح، التوصيل لكل تونس في 48 ساعة max، والخلاص عند الاستلام.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Deal TN">
+<meta property="og:url" content="https://smartdealtn.com/">
+<meta property="og:title" content="Smart Deal TN · الخلاص عند الاستلام">
+<meta property="og:description" content="منتوجات بسوم واضح، التوصيل لكل تونس في 48 ساعة max، وعندك الحق تحل الكولي قبل ما تخلص.">
+<meta property="og:image" content="https://smartdealtn.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_TN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Smart Deal TN · الخلاص عند الاستلام">
+<meta name="twitter:description" content="منتوجات بسوم واضح، التوصيل لكل تونس في 48 ساعة max.">
+<meta name="twitter:image" content="https://smartdealtn.com/assets/og.jpg">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch.png">
 <meta name="claude:search" content="Preview of a simple bilingual Arabic and French online store for the Tunisian shop Smart Deal TN. The homepage lists the products with photos and prices; each product page has the photos, the price, the delivery cost, quantity offers where there are some, and a short cash-on-delivery order form, followed by a thank-you page. Products: a solar dummy security camera (30 DT, packs up to 4 for 100 DT, 8 DT delivery) and the Lady Shaver 4 in 1 (45 DT, free delivery).">
@@ -155,6 +169,18 @@ body.has-stk{padding-bottom:84px}
 .ok .sum{text-align:start;background:#fff;border:1px solid var(--ln)}
 .err{color:var(--bad);font-weight:600;margin:8px 0 0}
 .ok .demo{color:var(--mut);font-size:13px;margin-top:14px}
+.ok .note{margin:10px 0 0;color:var(--mut);font-size:15px}
+.qty{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 0;font-weight:600}
+.qt{display:flex;align-items:center;gap:8px}
+.qt button{width:42px;height:42px;border-radius:12px;border:1.5px solid var(--ln);background:#fff;font-size:22px;font-weight:700;cursor:pointer;line-height:1}
+.qt button:disabled{opacity:.35;cursor:default}
+.qt output{min-width:28px;text-align:center;font-size:20px;font-weight:700}
+.revs{display:grid;gap:10px}
+.rev{background:#fff;border:1px solid var(--ln);border-radius:14px;padding:12px}
+.rev b{display:block}
+.rev .st{color:var(--or);letter-spacing:2px}
+.rev p{margin:6px 0 0}
+.rev img{max-width:100%;border-radius:10px;margin-top:8px}
 
 footer{background:#111;color:#d8d4ce;padding:26px 0 30px;margin-top:20px;font-size:15px}
 footer .cols{display:grid;gap:18px}
@@ -215,7 +241,7 @@ ar:{cur:'د.ت',lng:'FR',lngAl:'Version française',callAl:'كلّمنا',top:'L
  trust:'عندك الحق تحل coulis قبل ما تخلص',detH:'علاش تاخذها؟',
  f:{n:'الإسم واللقب',nE:'اكتب إسمك',t:'النومرو',tP:'مثلا 22 123 456',tE:'نومرو تونسي فيه 8 أرقام',g:'الولاية',gP:'اختار الولاية',gE:'اختار الولاية',a:'العنوان',aP:'المدينة، النهج، علامة قريبة',aE:'اكتب العنوان'},
  sum:['السوم','التوصيل','المجموع'],free:'بلاش',
- thx:n=>`يعطيك الصحّة ${n}!`,got:'توصلنا طلبك',call:p=>'باش نكلّموك باش نأكّدو قبل ما نبعثو.',home:'رجوع للستور',sendErr:`ما تبعثش الطلب، عاود ولّا كلّمنا على ${PHONE}.`,sending:'نبعثو في الطلب...',okDemo:'نسخة تجريبية: الطلب هذا ما تبعث لحتى حد.',
+ thx:n=>`يعطيك الصحّة ${n}!`,qtyL:'الكمية',keepNum:'خبّي نومرو الطلبية هذا، كان تحب تسأل علاها.',revH:'آراء الحرفاء',got:'توصلنا طلبك',call:p=>'باش نكلّموك باش نأكّدو قبل ما نبعثو.',home:'رجوع للستور',sendErr:`ما تبعثش الطلب، عاود ولّا كلّمنا على ${PHONE}.`,sending:'نبعثو في الطلب...',okDemo:'نسخة تجريبية: الطلب هذا ما تبعث لحتى حد.',
  ftTag:'سلعة مختارة، أسوام واضحة، وتخلّص كي توصلك. من الجم لكل تونس.',ftProd:'المنتوجات',ftCt:'تواصل معانا',phone:'التليفون:',fb:'Facebook: Smart Deal TN',ftDemo:'نسخة تجريبية للتصميم: الطلبات هوني ما تتبعث لحتى حد.',
  gov:['تونس','أريانة','بن عروس','منوبة','نابل','زغوان','بنزرت','باجة','جندوبة','الكاف','سليانة','سوسة','المنستير','المهدية','صفاقس','القيروان','القصرين','سيدي بوزيد','قابس','مدنين','تطاوين','قفصة','توزر','قبلي'],
  p:{cam:{name:'كاميرا فايك بالطاقة الشمسية',tag:'4 بـ 100 د.ت',
@@ -258,7 +284,7 @@ fr:{cur:'DT',lng:'ع',lngAl:'النسخة بالعربي',callAl:'Appelez-nous',
  trust:'Vous pouvez ouvrir le colis avant de payer',detH:'Pourquoi la choisir ?',
  f:{n:'Nom et prénom',nE:'Indiquez votre nom',t:'Téléphone',tP:'ex. 22 123 456',tE:'Numéro tunisien à 8 chiffres',g:'Gouvernorat',gP:'Choisissez',gE:'Choisissez le gouvernorat',a:'Adresse',aP:'Ville, rue, repère proche',aE:'Indiquez l’adresse'},
  sum:['Prix','Livraison','Total'],free:'Offerte',
- thx:n=>`Merci ${n} !`,got:'Votre commande est bien reçue',call:p=>'On vous appelle pour confirmer avant l’envoi.',home:'Retour à la boutique',sendErr:`La commande n’est pas partie. Réessayez ou appelez le ${PHONE}.`,sending:'Envoi en cours...',okDemo:'Version de démonstration : cette commande n’a été envoyée à personne.',
+ thx:n=>`Merci ${n} !`,qtyL:'Quantité',keepNum:'Gardez ce numéro de commande si vous avez une question.',revH:'Avis clients',got:'Votre commande est bien reçue',call:p=>'On vous appelle pour confirmer avant l’envoi.',home:'Retour à la boutique',sendErr:`La commande n’est pas partie. Réessayez ou appelez le ${PHONE}.`,sending:'Envoi en cours...',okDemo:'Version de démonstration : cette commande n’a été envoyée à personne.',
  ftTag:'Des produits choisis, des prix clairs, et vous payez à la réception. Depuis El Jem, partout en Tunisie.',ftProd:'Produits',ftCt:'Contact',phone:'Téléphone :',fb:'Facebook : Smart Deal TN',ftDemo:'Version de démonstration : les commandes ne sont envoyées à personne.',
  gov:['Tunis','Ariana','Ben Arous','Manouba','Nabeul','Zaghouan','Bizerte','Béja','Jendouba','Le Kef','Siliana','Sousse','Monastir','Mahdia','Sfax','Kairouan','Kasserine','Sidi Bouzid','Gabès','Médenine','Tataouine','Gafsa','Tozeur','Kébili'],
  p:{cam:{name:'Caméra factice solaire',tag:'4 pour 100 DT',
@@ -302,6 +328,7 @@ const PR={
  g5:{page:'console',img:'assets/console-poster-sm.jpg',ship:0,def:0,media:['assets/console-poster.jpg'],offers:[{q:1,p:45}]}
 };
 const PID={camera:'cam',shaver:'shv',heat:'hp',hair:'hair',fountain:'ftn',heater:'htr',console:'g5'};
+const QMAX=10,QTY={};
 const SEL={cam:3,shv:0,hp:0,hair:0,ftn:0,htr:0,g5:0};
 const IC={truck:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',check:'<path d="m5 12 5 5 9-10"/>',arrow:'<path d="m9 6 6 6-6 6"/>',phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/>',shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'};
 const ic=(n,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
@@ -314,6 +341,9 @@ let last=null,cur='cam';
 try{last=JSON.parse(localStorage.getItem('sd_last')||'null')}catch(e){}
 const LOGO='<img src="assets/logo-160.png" alt="" width="42" height="42"><span>Smart <b>Deal</b> TN</span>';
 
+/* آراء الحرفاء: حطّ هوني آراء حقيقية برك. الشكل: hp:[{name:'...',text:'...',stars:5,img:'assets/...'}] */
+const REV={};
+const revHTML=id=>{const r=REV[id]||[];if(!r.length)return '';return `<h2 class="h3">${T().revH}</h2><div class="revs">${r.map(v=>`<div class="rev"><b>${esc(v.name)}</b>${v.stars?`<span class="st" aria-label="${v.stars}/5">${'★'.repeat(v.stars)}</span>`:''}${v.text?`<p>${esc(v.text)}</p>`:''}${v.img?`<img src="${v.img}" alt="" loading="lazy">`:''}</div>`).join('')}</div>`};
 const shell=()=>{const t=T(),h=document.documentElement;h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';
  $('#top').textContent=t.top;
  $('#hd').innerHTML=`<a class="logo" href="#home" aria-label="Smart Deal TN">${LOGO}</a>
@@ -335,7 +365,7 @@ home(){const t=T();return `<div class="wrap"><section class="intro"><h1>Smart De
 <section class="sec"><h2>${t.howH}</h2><ol class="steps">${t.how.map(([b,s],i)=>`<li><span class="n">${i+1}</span><span><b>${b}</b><small>${s}</small></span></li>`).join('')}</ol></section>
 <section class="sec"><h2>${t.faqH}</h2>${faqHTML()}</section></div>`},
 
-prod(id){const t=T(),P=PR[id],x=t.p[id],f=t.f,sel=SEL[id],o=P.offers[sel],multi=P.offers.length>1,full=q=>P.offers[0].p*q;
+prod(id){const t=T(),P=PR[id],x=t.p[id],f=t.f,sel=SEL[id],o=P.offers[sel],q=QTY[id]||1,multi=P.offers.length>1,full=q=>P.offers[0].p*q;
  return `<div class="wrap"><a class="back" href="#home">${ic('arrow','flip')}${t.back}</a>
 <div class="pp"><div class="gal"><div class="slides" id="sl" tabindex="0" aria-label="${x.name}">${P.media.map((m,i)=>`<div><img src="${m}" alt="${x.alts[i]||''}"${i?' loading="lazy"':''}></div>`).join('')}</div>
 ${P.media.length>1?`<div class="dots">${P.media.map((m,i)=>`<button type="button" data-i="${i}" class="${i?'':'on'}" aria-label="${x.alts[i]||i+1}"></button>`).join('')}</div>`:''}</div>
@@ -349,29 +379,33 @@ ${multi?`<h2 class="h3">${t.pick}</h2><div class="offers" id="ofs" role="radiogr
 <label class="f">${f.t}<input name="t" type="tel" inputmode="numeric" autocomplete="tel" placeholder="${f.tP}" dir="ltr" required><span class="er">${f.tE}</span></label>
 <label class="f">${f.g}<select name="g" required><option value="">${f.gP}</option>${t.gov.map((g,i)=>`<option value="${i}">${g}</option>`).join('')}</select><span class="er">${f.gE}</span></label>
 <label class="f">${f.a}<input name="a" autocomplete="street-address" placeholder="${f.aP}" required><span class="er">${f.aE}</span></label>
-<div class="sum" id="sum">${sumHTML(o.p,P.ship)}</div>
-<button class="btn" type="submit" id="cb">${t.confirm} · ${dt(o.p+P.ship)}</button>
+<div class="qty"><span>${t.qtyL}</span><div class="qt"><button type="button" id="qm" aria-label="-"${q<=1?' disabled':''}>−</button><output id="qn" aria-live="polite">${q}</output><button type="button" id="qp" aria-label="+"${q>=QMAX?' disabled':''}>+</button></div></div>
+<div class="sum" id="sum">${sumHTML(o.p*q,P.ship)}</div>
+<button class="btn" type="submit" id="cb">${t.confirm} · ${dt(o.p*q+P.ship)}</button>
 <p class="trust">${ic('shield')}${t.trust}</p></form>
 <h2 class="h3">${t.detH}</h2><ul class="feat">${x.feat.map(([b,s])=>`<li>${ic('check')}<span><b>${b}</b><small>${s}</small></span></li>`).join('')}</ul>
+${revHTML(id)}
 <h2 class="h3">${t.faqH}</h2>${faqHTML()}
 </div></div></div>`},
 
 merci(){if(!last)return V.home();const t=T(),l=last,x=t.p[l.p]||t.p.cam,P=PR[l.p]||PR.cam;return `<div class="wrap"><div class="ok"><div class="ic">${ic('check')}</div>
 <h1>${t.thx(esc(String(l.name).split(' ')[0]))}</h1><p style="margin:0">${t.got}</p><div class="num">${esc(l.num)}</div>
 <p style="margin:0">${t.call(`<b dir="ltr">${esc(l.tel.replace(/(\d\d)(\d{3})(\d{3})/,'$1 $2 $3'))}</b>`)}</p>
-<div class="sum"><div><b>${x.name}</b><span>${P.offers.length>1?t.offT[l.o]:''}</span></div>${sumHTML(l.price,l.ship)}<div style="color:var(--mut)">${esc(t.gov[l.gi]||'')} · ${esc(l.addr)}</div></div>
+<div class="sum"><div><b>${x.name}${(l.q||1)>1?' ×'+l.q:''}</b><span>${P.offers.length>1?t.offT[l.o]:''}</span></div>${sumHTML(l.price,l.ship)}<div style="color:var(--mut)">${esc(t.gov[l.gi]||'')} · ${esc(l.addr)}</div></div>
+<p class="note">${t.trust}</p><p class="note">${t.top}</p><p class="note">${t.keepNum}</p>
 <a class="btn" href="#home">${t.home}</a>${ORDER_URL?'':`<p class="demo">${t.okDemo}</p>`}</div></div>`}
 };
 
 const valid=f=>{let ok=true;for(const el of f.querySelectorAll('[required]')){let v=el.value.trim(),good=!!v;if(el.name==='t'){v=v.replace(/\D/g,'').replace(/^216/,'');good=/^[2-9]\d{7}$/.test(v)}el.closest('label').classList.toggle('bad',!good);if(!good&&ok){el.focus();ok=false}}return ok};
-const refresh=()=>{const t=T(),P=PR[cur],sel=SEL[cur],o=P.offers[sel];
+const refresh=()=>{const t=T(),P=PR[cur],sel=SEL[cur],o=P.offers[sel],q=QTY[cur]||1;
+ if($('#qn')){$('#qn').textContent=q;$('#qm').disabled=q<=1;$('#qp').disabled=q>=QMAX}
  if($('#pp'))$('#pp').textContent=dt(o.p);if($('#pq'))$('#pq').textContent=t.offT[sel];
  document.querySelectorAll('.of').forEach(l=>l.classList.toggle('on',+l.querySelector('input').value===sel));
- if($('#sum'))$('#sum').innerHTML=sumHTML(o.p,P.ship);if($('#cb'))$('#cb').textContent=`${t.confirm} · ${dt(o.p+P.ship)}`;
- $('#stkp').textContent=dt(o.p);$('#stks').textContent=t.ship(P.ship);$('#stkb').textContent=t.orderNow};
+ if($('#sum'))$('#sum').innerHTML=sumHTML(o.p*q,P.ship);if($('#cb'))$('#cb').textContent=`${t.confirm} · ${dt(o.p*q+P.ship)}`;
+ $('#stkp').textContent=dt(o.p*q+P.ship);$('#stks').textContent=t.ship(P.ship);$('#stkb').textContent=t.orderNow};
 
 const px=(ev,d,o)=>{try{window.fbq&&fbq('track',ev,d,o)}catch(e){}};
-const pxd=id=>{const o=PR[id].offers[SEL[id]];return{content_ids:[PR[id].page],content_name:L.ar.p[id].name,content_type:'product',value:o.p+PR[id].ship,currency:'TND',num_items:o.q}};
+const pxd=id=>{const o=PR[id].offers[SEL[id]],q=QTY[id]||1;return{content_ids:[PR[id].page],content_name:L.ar.p[id].name,content_type:'product',value:o.p*q+PR[id].ship,currency:'TND',num_items:o.q*q}};
 let pxIC=false;
 const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#order')){location.hash=PR[cur].page;return}if(keep!==true)return;h=PR[cur].page}
  const isP=!!PID[h];if(isP)cur=PID[h];if(h!=='merci'&&!isP)h='home';
@@ -380,6 +414,7 @@ const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#
  if(!isP)return;
  refresh();const id=cur;
  if(keep!==true){px('ViewContent',pxd(id));pxIC=false}
+ const qs=d=>{QTY[id]=Math.min(QMAX,Math.max(1,(QTY[id]||1)+d));refresh()};$('#qm')&&$('#qm').addEventListener('click',()=>qs(-1));$('#qp')&&$('#qp').addEventListener('click',()=>qs(1));
  const ofs=$('#ofs');ofs&&ofs.addEventListener('change',e=>{SEL[id]=+e.target.value;refresh()});
  const sl=$('#sl'),dots=[...document.querySelectorAll('.dots button')];
  dots.forEach(b=>b.addEventListener('click',()=>sl.children[+b.dataset.i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})));
@@ -387,16 +422,17 @@ const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#
  const f=$('#order');
  f.addEventListener('input',e=>{const l=e.target.closest('label');l&&l.classList.remove('bad')});
  f.addEventListener('focusin',()=>{if(!pxIC){pxIC=true;px('InitiateCheckout',pxd(id))}});
- f.addEventListener('submit',e=>{e.preventDefault();if(!valid(f))return;const d=Object.fromEntries(new FormData(f)),o=PR[id].offers[SEL[id]];
-  last={num:'SD-'+(Date.now()%1000000).toString().padStart(6,'0'),p:id,o:SEL[id],price:o.p,ship:PR[id].ship,name:d.n.trim(),tel:d.t.replace(/\D/g,'').slice(-8),gi:+d.g,addr:d.a.trim()};
+ f.addEventListener('submit',e=>{e.preventDefault();if(!valid(f))return;const d=Object.fromEntries(new FormData(f)),o=PR[id].offers[SEL[id]],q=QTY[id]||1;
+  last={num:'SD-'+(Date.now()%1000000).toString().padStart(6,'0'),p:id,o:SEL[id],q,price:o.p*q,ship:PR[id].ship,name:d.n.trim(),tel:d.t.replace(/\D/g,'').slice(-8),gi:+d.g,addr:d.a.trim()};
   const done=sent=>{try{localStorage.setItem('sd_last',JSON.stringify(last))}catch(e){}if(sent)px('Purchase',Object.assign(pxd(id),{value:last.price+last.ship,order_id:last.num}),{eventID:last.num});location.hash='merci'};
   if(!ORDER_URL){done();return}
+  const offTxt=PR[id].offers.length>1?L.ar.offT[last.o]+(q>1?` × ${q}`:''):(q>1?`${q} قطع`:'قطعة');
   const t=T(),x=L.ar.p[id],b=$('#cb'),old=b.textContent;b.disabled=true;b.textContent=t.sending;
   const err=$('#oerr');err&&err.remove();
-  if(SHEET_URL){try{fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({num:last.num,product:x.name,offer:PR[id].offers.length>1?L.ar.offT[last.o]:'قطعة',price:last.price,ship:last.ship,total:last.price+last.ship,name:last.name,tel:last.tel,gov:L.ar.gov[last.gi]||'',addr:last.addr})}).catch(()=>{})}catch(e){}}
+  if(SHEET_URL){try{fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({num:last.num,product:x.name,offer:offTxt,price:last.price,ship:last.ship,total:last.price+last.ship,name:last.name,tel:last.tel,gov:L.ar.gov[last.gi]||'',addr:last.addr})}).catch(()=>{})}catch(e){}}
   fetch(ORDER_URL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
    _subject:`طلبية جديدة ${last.num} · ${x.name}`,_template:'table',_captcha:'false',
-   'رقم الطلب':last.num,'المنتوج':x.name,'العرض':PR[id].offers.length>1?L.ar.offT[last.o]:'قطعة',
+   'رقم الطلب':last.num,'المنتوج':x.name,'العرض':offTxt,'الكمية':String(q),
    'السوم':`${last.price} د.ت`,'التوصيل':last.ship?`${last.ship} د.ت`:'بلاش','المجموع':`${last.price+last.ship} د.ت`,
    'الإسم':last.name,'النومرو':last.tel,'الولاية':L.ar.gov[last.gi]||'','العنوان':last.addr})})
   .then(r=>{if(!r.ok)throw 0;return r.json().catch(()=>({}))}).then(j=>{if(j&&(j.success===false||j.success==='false'))throw 0;done(true)})
