@@ -168,6 +168,23 @@ footer .demo{margin:18px 0 0;font-size:13px;color:#9a958e}
 .toast.show{opacity:1}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1061580293427280');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1061580293427280&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -353,21 +370,26 @@ const refresh=()=>{const t=T(),P=PR[cur],sel=SEL[cur],o=P.offers[sel];
  if($('#sum'))$('#sum').innerHTML=sumHTML(o.p,P.ship);if($('#cb'))$('#cb').textContent=`${t.confirm} · ${dt(o.p+P.ship)}`;
  $('#stkp').textContent=dt(o.p);$('#stks').textContent=t.ship(P.ship);$('#stkb').textContent=t.orderNow};
 
+const px=(ev,d,o)=>{try{window.fbq&&fbq('track',ev,d,o)}catch(e){}};
+const pxd=id=>{const o=PR[id].offers[SEL[id]];return{content_ids:[PR[id].page],content_name:L.ar.p[id].name,content_type:'product',value:o.p+PR[id].ship,currency:'TND',num_items:o.q}};
+let pxIC=false;
 const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#order')){location.hash=PR[cur].page;return}if(keep!==true)return;h=PR[cur].page}
  const isP=!!PID[h];if(isP)cur=PID[h];if(h!=='merci'&&!isP)h='home';
  const y=window.scrollY;$('#app').innerHTML=isP?V.prod(cur):V[h]();window.scrollTo(0,keep===true?y:0);
  const stk=$('#stk');stk.classList.toggle('show',isP);document.body.classList.toggle('has-stk',isP);stk.style.visibility='';
  if(!isP)return;
  refresh();const id=cur;
+ if(keep!==true){px('ViewContent',pxd(id));pxIC=false}
  const ofs=$('#ofs');ofs&&ofs.addEventListener('change',e=>{SEL[id]=+e.target.value;refresh()});
  const sl=$('#sl'),dots=[...document.querySelectorAll('.dots button')];
  dots.forEach(b=>b.addEventListener('click',()=>sl.children[+b.dataset.i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})));
  sl.addEventListener('scroll',()=>{const i=Math.round(Math.abs(sl.scrollLeft)/sl.clientWidth);dots.forEach((b,k)=>b.classList.toggle('on',k===i))},{passive:true});
  const f=$('#order');
  f.addEventListener('input',e=>{const l=e.target.closest('label');l&&l.classList.remove('bad')});
+ f.addEventListener('focusin',()=>{if(!pxIC){pxIC=true;px('InitiateCheckout',pxd(id))}});
  f.addEventListener('submit',e=>{e.preventDefault();if(!valid(f))return;const d=Object.fromEntries(new FormData(f)),o=PR[id].offers[SEL[id]];
   last={num:'SD-'+(Date.now()%1000000).toString().padStart(6,'0'),p:id,o:SEL[id],price:o.p,ship:PR[id].ship,name:d.n.trim(),tel:d.t.replace(/\D/g,'').slice(-8),gi:+d.g,addr:d.a.trim()};
-  const done=()=>{try{localStorage.setItem('sd_last',JSON.stringify(last))}catch(e){}location.hash='merci'};
+  const done=sent=>{try{localStorage.setItem('sd_last',JSON.stringify(last))}catch(e){}if(sent)px('Purchase',Object.assign(pxd(id),{value:last.price+last.ship,order_id:last.num}),{eventID:last.num});location.hash='merci'};
   if(!ORDER_URL){done();return}
   const t=T(),x=L.ar.p[id],b=$('#cb'),old=b.textContent;b.disabled=true;b.textContent=t.sending;
   const err=$('#oerr');err&&err.remove();
@@ -377,7 +399,7 @@ const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#
    'رقم الطلب':last.num,'المنتوج':x.name,'العرض':PR[id].offers.length>1?L.ar.offT[last.o]:'قطعة',
    'السوم':`${last.price} د.ت`,'التوصيل':last.ship?`${last.ship} د.ت`:'بلاش','المجموع':`${last.price+last.ship} د.ت`,
    'الإسم':last.name,'النومرو':last.tel,'الولاية':L.ar.gov[last.gi]||'','العنوان':last.addr})})
-  .then(r=>{if(!r.ok)throw 0;return r.json().catch(()=>({}))}).then(j=>{if(j&&(j.success===false||j.success==='false'))throw 0;done()})
+  .then(r=>{if(!r.ok)throw 0;return r.json().catch(()=>({}))}).then(j=>{if(j&&(j.success===false||j.success==='false'))throw 0;done(true)})
   .catch(()=>{b.disabled=false;b.textContent=old;b.insertAdjacentHTML('afterend',`<p id="oerr" class="err" role="alert">${t.sendErr}</p>`)})});
  if('IntersectionObserver' in window){new IntersectionObserver(es=>{for(const x of es)stk.style.visibility=x.isIntersecting?'hidden':'visible'}).observe(f)}
 };
