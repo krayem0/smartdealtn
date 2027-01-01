@@ -271,7 +271,11 @@ ar:{cur:'د.ت',lng:'FR',lngAl:'Version française',callAl:'كلّمنا',top:'L
   g5:{name:'كونسول ألعاب G5',tag:'التوصيل بلاش',
    alts:['إعلان كونسول G5: 45 د.ت والتوصيل بلاش'],
    desc:'كونسول صغيرة تتهز في الجيب، فيها أكثر من 400 لعبة قديمة (rétro). شاشة ملوّنة HD وبيلة تشدّ برشا.',
-   feat:[['+400 لعبة','ألعاب rétro محطوطة فيها'],['شاشة HD','ملوّنة وواضحة'],['بيلة تشدّ برشا','تلعب مدّة طويلة'],['صغيرة','تتهز في الجيب'],['التوصيل بلاش','لكل الولايات']]}}},
+   feat:[['+400 لعبة','ألعاب rétro محطوطة فيها'],['شاشة HD','ملوّنة وواضحة'],['بيلة تشدّ برشا','تلعب مدّة طويلة'],['صغيرة','تتهز في الجيب'],['التوصيل بلاش','لكل الولايات']]},
+  vgr:{name:'ماكينة حلاقة VGR 005 للشعر واللحية',tag:'التوصيل بلاش',
+   alts:['إعلان ماكينة VGR 005: 80 د.ت والتوصيل بلاش'],
+   desc:'ماكينة حلاقة احترافية VGR 005 للشعر واللحية. شفرات دقيقة، شاشة LCD، تتشارجا بالـ USB، وتجي بـ 8 أمشاط وفرشاية.',
+   feat:[['شفرات دقيقة','قصّة نظيفة للشعر واللحية'],['شاشة LCD','تشوف فيها البيلة والسرعة'],['تتشارجا بالـ USB','بلا ما تحتاج بريز خاصة'],['8 أمشاط','من 1.5 لـ 18 ملم'],['التوصيل بلاش','لكل الولايات']]}}},
 fr:{cur:'DT',lng:'ع',lngAl:'النسخة بالعربي',callAl:'Appelez-nous',top:'Livraison express partout en Tunisie · 48h max',
  slogan:'De bons produits à prix clairs, livrés chez vous. Vous payez à la réception.',
  perks:[['cash','Paiement à la réception'],['eye','Vérifiez avant de payer'],['truck','Les 24 gouvernorats']],
@@ -314,7 +318,11 @@ fr:{cur:'DT',lng:'ع',lngAl:'النسخة بالعربي',callAl:'Appelez-nous',
   g5:{name:'Console de jeux G5',tag:'Livraison offerte',
    alts:['Affiche de la console G5 : 45 DT, livraison offerte'],
    desc:'Une console de poche avec plus de 400 jeux rétro. Écran couleur HD et grande autonomie.',
-   feat:[['+400 jeux','Jeux rétro inclus'],['Écran HD','Couleur et net'],['Longue autonomie','On joue longtemps'],['Compacte','Tient dans la poche'],['Livraison offerte','Dans les 24 gouvernorats']]}}}
+   feat:[['+400 jeux','Jeux rétro inclus'],['Écran HD','Couleur et net'],['Longue autonomie','On joue longtemps'],['Compacte','Tient dans la poche'],['Livraison offerte','Dans les 24 gouvernorats']]},
+  vgr:{name:'Tondeuse VGR 005 cheveux et barbe',tag:'Livraison offerte',
+   alts:['Affiche de la tondeuse VGR 005 : 80 DT, livraison offerte'],
+   desc:'Tondeuse professionnelle VGR 005 pour cheveux et barbe. Lames précises, écran LCD, rechargeable USB, livrée avec 8 sabots et une brosse.',
+   feat:[['Lames précises','Coupe nette cheveux et barbe'],['Écran LCD','Batterie et vitesse'],['Rechargeable USB','Sans prise spéciale'],['8 sabots','De 1,5 à 18 mm'],['Livraison offerte','Dans les 24 gouvernorats']]}}}
 };
 const PR={
  cam:{page:'camera',img:'assets/cam-poster-sm.jpg',ship:8,def:3,
@@ -325,11 +333,12 @@ const PR={
  hair:{page:'hair',img:'assets/hair-poster-sm.jpg',ship:0,def:0,media:['assets/hair-poster.jpg'],offers:[{q:1,p:80}]},
  ftn:{page:'fountain',img:'assets/fountain-poster-sm.jpg',ship:0,def:0,media:['assets/fountain-poster.jpg'],offers:[{q:1,p:45}]},
  htr:{page:'heater',img:'assets/heater-poster-sm.jpg',ship:8,def:0,media:['assets/heater-poster.jpg'],offers:[{q:1,p:95}]},
- g5:{page:'console',img:'assets/console-poster-sm.jpg',ship:0,def:0,media:['assets/console-poster.jpg'],offers:[{q:1,p:45}]}
+ g5:{page:'console',img:'assets/console-poster-sm.jpg',ship:0,def:0,media:['assets/console-poster.jpg'],offers:[{q:1,p:45}]},
+ vgr:{page:'clipper',img:'assets/vgr005-poster-sm.jpg',ship:0,def:0,media:['assets/vgr005-poster.jpg'],offers:[{q:1,p:80}]}
 };
-const PID={camera:'cam',shaver:'shv',heat:'hp',hair:'hair',fountain:'ftn',heater:'htr',console:'g5'};
+const PID={camera:'cam',shaver:'shv',heat:'hp',hair:'hair',fountain:'ftn',heater:'htr',console:'g5',clipper:'vgr'};
 const QMAX=10,QTY={};
-const SEL={cam:3,shv:0,hp:0,hair:0,ftn:0,htr:0,g5:0};
+const SEL={cam:3,shv:0,hp:0,hair:0,ftn:0,htr:0,g5:0,vgr:0};
 const IC={truck:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',check:'<path d="m5 12 5 5 9-10"/>',arrow:'<path d="m9 6 6 6-6 6"/>',phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/>',shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'};
 const ic=(n,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
 let lang='ar';
