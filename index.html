@@ -207,6 +207,12 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1061580293427280');
 fbq('track', 'PageView');
+(function(){var OLD='1061580293427280',c=null;try{c=localStorage.getItem('sd_px2')}catch(e){}
+if(c){fbq('init',c);fbq('trackSingle',c,'PageView')}
+var f=window.fetch?fetch('/api/settings').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(s){var id=String(s&&s.pixel||'');
+ if(/^\d{10,20}$/.test(id)&&id!==OLD){if(id!==c){fbq('init',id);fbq('trackSingle',id,'PageView')}try{localStorage.setItem('sd_px2',id)}catch(e){}}
+ else{try{localStorage.removeItem('sd_px2')}catch(e){}}}).catch(function(){}):Promise.resolve();
+window.__pxReady=Promise.race([f,new Promise(function(r){setTimeout(r,2500)})]);})();
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1061580293427280&ev=PageView&noscript=1"
@@ -414,7 +420,7 @@ const refresh=()=>{const t=T(),P=PR[cur],sel=SEL[cur],o=P.offers[sel],q=QTY[cur]
  if($('#sum'))$('#sum').innerHTML=sumHTML(o.p*q,P.ship);if($('#cb'))$('#cb').textContent=`${t.confirm} · ${dt(o.p*q+P.ship)}`;
  $('#stkp').textContent=dt(o.p*q+P.ship);$('#stks').textContent=t.ship(P.ship);$('#stkb').textContent=t.orderNow};
 
-const px=(ev,d,o)=>{try{window.fbq&&fbq('track',ev,d,o)}catch(e){}};
+const px=(ev,d,o)=>{const go=()=>{try{window.fbq&&fbq('track',ev,d,o)}catch(e){}};(window.__pxReady||Promise.resolve()).then(go,go)};
 const pxd=id=>{const o=PR[id].offers[SEL[id]],q=QTY[id]||1;return{content_ids:[PR[id].page],content_name:L.ar.p[id].name,content_type:'product',value:o.p*q+PR[id].ship,currency:'TND',num_items:o.q*q}};
 let pxIC=false;
 const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#order')){location.hash=PR[cur].page;return}if(keep!==true)return;h=PR[cur].page}
@@ -432,7 +438,7 @@ const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#
  sl.addEventListener('scroll',()=>{const i=Math.round(Math.abs(sl.scrollLeft)/sl.clientWidth);dots.forEach((b,k)=>b.classList.toggle('on',k===i))},{passive:true});
  const f=$('#order');
  f.addEventListener('input',e=>{const l=e.target.closest('label');l&&l.classList.remove('bad')});
- f.addEventListener('focusin',()=>{if(!pxIC){pxIC=true;px('InitiateCheckout',pxd(id))}});
+ f.addEventListener('focusin',()=>{if(!pxIC){pxIC=true;px('AddToCart',pxd(id));px('InitiateCheckout',pxd(id))}});
  f.addEventListener('submit',e=>{e.preventDefault();if(!valid(f))return;const d=Object.fromEntries(new FormData(f)),o=PR[id].offers[SEL[id]],q=QTY[id]||1;
   last={num:'SD-'+(Date.now()%1000000).toString().padStart(6,'0'),p:id,o:SEL[id],q,price:o.p*q,ship:PR[id].ship,name:d.n.trim(),tel:d.t.replace(/\D/g,'').slice(-8),gi:+d.g,addr:d.a.trim()};
   const done=sent=>{try{localStorage.setItem('sd_last',JSON.stringify(last))}catch(e){}if(sent)px('Purchase',Object.assign(pxd(id),{value:last.price+last.ship,order_id:last.num}),{eventID:last.num});location.hash='merci'};
