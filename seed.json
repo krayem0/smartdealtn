@@ -1,0 +1,266 @@
+[
+ {
+  "id": "camera",
+  "ar": "كاميرا فايك بالطاقة الشمسية",
+  "fr": "Caméra factice solaire",
+  "tag": "4 بـ 100 د.ت",
+  "tagfr": "4 pour 100 DT",
+  "price": 30,
+  "ship": 8,
+  "dar": [
+   "تبان كاميرا حقيقية وضوّها الأحمر يغمز، تخوّف اللي يخمّم يعمل حاجة. تتشارجا بالشمس، بلا خيوط وبلا كوران.",
+   "ضوّ أحمر يغمز: يبان من بعيد كيف الكاميرا الخدّامة",
+   "ضوّ أبيض: يشعل كي تحسّ بالحركة",
+   "تتشارجا بالشمس: وفيها بيلة تشدّ الليل الكل",
+   "تركيب ساهل: تجي بالقطعة متاع الحيط والبراغي",
+   "كاميرا فايك: ما تصوّرش وما تسجّلش، هي للردع"
+  ],
+  "dfr": [
+   "Elle ressemble à une vraie caméra et sa LED rouge clignote : de quoi faire réfléchir ceux qui auraient une mauvaise idée. Rechargée au soleil, sans câble ni prise.",
+   "LED rouge clignotante: Visible de loin, comme une caméra en marche",
+   "Lumière blanche: S’allume quand elle détecte un mouvement",
+   "Rechargée au soleil: Avec une batterie qui tient la nuit",
+   "Pose facile: Livrée avec support mural et vis",
+   "Caméra factice: Elle ne filme pas et n’enregistre rien, elle dissuade"
+  ],
+  "img": "assets/cam-poster.jpg",
+  "imgs": [
+   "assets/cam-poster.jpg",
+   "assets/cam-red.jpg",
+   "assets/cam-light.jpg",
+   "assets/cam-front.jpg",
+   "assets/cam-battery.jpg",
+   "assets/cam-box.jpg"
+  ],
+  "thumb": "assets/cam-poster-sm.jpg",
+  "offers": [
+   {
+    "q": 1,
+    "p": 30,
+    "best": 0
+   },
+   {
+    "q": 2,
+    "p": 55,
+    "best": 0
+   },
+   {
+    "q": 3,
+    "p": 85,
+    "best": 0
+   },
+   {
+    "q": 4,
+    "p": 100,
+    "best": 1
+   }
+  ],
+  "def": 3
+ },
+ {
+  "id": "shaver",
+  "ar": "Lady Shaver 4 في 1 للنسا",
+  "fr": "Lady Shaver 4 en 1",
+  "tag": "التوصيل بلاش",
+  "tagfr": "Livraison offerte",
+  "price": 45,
+  "ship": 0,
+  "dar": [
+   "ماكينة صغيرة للنسا: تنحّي الشعر من الساقين والإبطين والمناطق الحسّاسة، وتحدّد بيها الحواجب.",
+   "4 في 1: الساقين، الإبطين، الحواجب والمناطق الحسّاسة",
+   "شحن سريع: تتشارجا بالخف",
+   "ساهلة في الاستعمال: تخدم بيها وحدك في الدار",
+   "التوصيل بلاش: لكل الولايات"
+  ],
+  "dfr": [
+   "Un petit rasoir pour femme : jambes, aisselles et zones sensibles, et il dessine aussi les sourcils.",
+   "4 en 1: Jambes, aisselles, sourcils et zones sensibles",
+   "Charge rapide: Se recharge vite",
+   "Facile à utiliser: À la maison, en toute autonomie",
+   "Livraison offerte: Dans les 24 gouvernorats"
+  ],
+  "img": "assets/shaver-poster.jpg",
+  "imgs": [
+   "assets/shaver-poster.jpg"
+  ],
+  "thumb": "assets/shaver-poster-sm.jpg"
+ },
+ {
+  "id": "heat",
+  "ar": "وسادة تدليك حراري للكرش",
+  "fr": "Ceinture chauffante de massage",
+  "tag": "PROMO 28 د.ت",
+  "tagfr": "PROMO 28 DT",
+  "price": 28,
+  "ship": 8,
+  "dar": [
+   "سخانة ومساج في وسادة وحدة: تلبسها على كرشك بالسمطة، تدفّي وتعمل مساج، وتنجم تتحرّك بيها عادي في الدار.",
+   "سخانة: 3 درجات متاع حرارة",
+   "مساج: 4 أنواع متاع مساج",
+   "تتلبس بالسمطة: على الكرش، وتتحرّك بيها عادي",
+   "شاشة صغيرة: تشوف عليها الدرجة اللي مختارها"
+  ],
+  "dfr": [
+   "Chaleur et massage dans une seule ceinture : elle se porte sur le ventre avec sa sangle, chauffe et masse, et vous bougez librement.",
+   "Chaleur: 3 niveaux",
+   "Massage: 4 modes",
+   "Avec sangle: Sur le ventre, vous bougez librement",
+   "Petit écran: Pour voir le niveau choisi"
+  ],
+  "img": "assets/heat-poster.jpg",
+  "imgs": [
+   "assets/heat-poster.jpg",
+   "assets/heat-2.jpg",
+   "assets/heat-3.jpg",
+   "assets/heat-4.jpg"
+  ],
+  "thumb": "assets/heat-poster-sm.jpg",
+  "old": 38
+ },
+ {
+  "id": "hair",
+  "ar": "كوفري سشوار وليسور M-EZRQ 2 في 1",
+  "fr": "Coffret sèche-cheveux et lisseur M-EZRQ 2 en 1",
+  "tag": "التوصيل بلاش",
+  "tagfr": "Livraison offerte",
+  "price": 80,
+  "ship": 0,
+  "dar": [
+   "كوفري فيه زوز في وحدة: سشوار قوي، وليسور يسلّك الشعر ويعمل البوكلات زادة. سيراميك وكيراتين، ويسخن في لحظة.",
+   "سشوار قوي: ينشّف الشعر فيسع",
+   "ليسور: يسلّك الشعر ويعمل البوكلات",
+   "سيراميك وكيراتين: يسخن في لحظة",
+   "التوصيل بلاش: لكل الولايات"
+  ],
+  "dfr": [
+   "Un coffret 2 en 1 : un sèche-cheveux puissant et un lisseur qui lisse et fait aussi des boucles. Céramique et kératine, chauffe en un instant.",
+   "Sèche-cheveux puissant: Séchage rapide",
+   "Lisseur: Lisse et fait des boucles",
+   "Céramique et kératine: Chauffe en un instant",
+   "Livraison offerte: Dans les 24 gouvernorats"
+  ],
+  "img": "assets/hair-poster.jpg",
+  "imgs": [
+   "assets/hair-poster.jpg"
+  ],
+  "thumb": "assets/hair-poster-sm.jpg"
+ },
+ {
+  "id": "fountain",
+  "ar": "نافورة LED بالحجر",
+  "fr": "Fontaine LED avec pierres",
+  "tag": "التوصيل بلاش",
+  "tagfr": "Livraison offerte",
+  "price": 45,
+  "ship": 0,
+  "dar": [
+   "نافورة صغيرة بالحجر والماء يهبط من طبقة لطبقة، وفيها ضوّ LED. تعطي جو هادي في الدار، وتنفع ديكور ولّا كادو.",
+   "ضوّ LED: يضوّي الماء والحجر",
+   "جو هادي: صوت الماء يريّح",
+   "ديكور مودرن: للصالة ولّا البيرو",
+   "كادو باهي: وتوصلك بلاش لكل الولايات"
+  ],
+  "dfr": [
+   "Une petite fontaine en cascade avec pierres et éclairage LED. Ambiance zen à la maison, déco ou cadeau.",
+   "Éclairage LED: Illumine l’eau et les pierres",
+   "Ambiance zen: Le bruit de l’eau apaise",
+   "Déco moderne: Salon ou bureau",
+   "Idée cadeau: Livraison offerte partout"
+  ],
+  "img": "assets/fountain-poster.jpg",
+  "imgs": [
+   "assets/fountain-poster.jpg"
+  ],
+  "thumb": "assets/fountain-poster-sm.jpg"
+ },
+ {
+  "id": "heater",
+  "ar": "شوفاج كوارتز General Gold",
+  "fr": "Chauffage quartz General Gold",
+  "tag": "جديد",
+  "tagfr": "Nouveau",
+  "price": 95,
+  "ship": 8,
+  "dar": [
+   "شوفاج كوارتز General Gold (موديل TCQH89D) يسخّن البيت فيسع. فيه 4 قطع متاع سخانة و4 درجات، بالحماية وبالرويضات.",
+   "2000W: 220-240V",
+   "4 قطع سخانة: يسخّن فيسع",
+   "4 درجات حرارة: تختار قدّاش تحب",
+   "بالحماية: آمن في الدار",
+   "بالرويضات: تهزّو من بيت لبيت بالساهل"
+  ],
+  "dfr": [
+   "Chauffage quartz General Gold (modèle TCQH89D) qui chauffe vite. 4 éléments, 4 niveaux, avec protection et roues.",
+   "2000W: 220-240V",
+   "4 éléments: Chauffe vite",
+   "4 niveaux: Température au choix",
+   "Avec protection: Sûr à la maison",
+   "Avec roues: Se déplace facilement"
+  ],
+  "img": "assets/heater-poster.jpg",
+  "imgs": [
+   "assets/heater-poster.jpg"
+  ],
+  "thumb": "assets/heater-poster-sm.jpg"
+ },
+ {
+  "id": "console",
+  "ar": "كونسول ألعاب G5",
+  "fr": "Console de jeux G5",
+  "tag": "التوصيل بلاش",
+  "tagfr": "Livraison offerte",
+  "price": 45,
+  "ship": 0,
+  "dar": [
+   "كونسول صغيرة تتهز في الجيب، فيها أكثر من 400 لعبة قديمة (rétro). شاشة ملوّنة HD وبيلة تشدّ برشا.",
+   "+400 لعبة: ألعاب rétro محطوطة فيها",
+   "شاشة HD: ملوّنة وواضحة",
+   "بيلة تشدّ برشا: تلعب مدّة طويلة",
+   "صغيرة: تتهز في الجيب",
+   "التوصيل بلاش: لكل الولايات"
+  ],
+  "dfr": [
+   "Une console de poche avec plus de 400 jeux rétro. Écran couleur HD et grande autonomie.",
+   "+400 jeux: Jeux rétro inclus",
+   "Écran HD: Couleur et net",
+   "Longue autonomie: On joue longtemps",
+   "Compacte: Tient dans la poche",
+   "Livraison offerte: Dans les 24 gouvernorats"
+  ],
+  "img": "assets/console-poster.jpg",
+  "imgs": [
+   "assets/console-poster.jpg"
+  ],
+  "thumb": "assets/console-poster-sm.jpg"
+ },
+ {
+  "id": "clipper",
+  "ar": "ماكينة حلاقة VGR 005 للشعر واللحية",
+  "fr": "Tondeuse VGR 005 cheveux et barbe",
+  "tag": "التوصيل بلاش",
+  "tagfr": "Livraison offerte",
+  "price": 80,
+  "ship": 0,
+  "dar": [
+   "ماكينة حلاقة احترافية VGR 005 للشعر واللحية. شفرات دقيقة، شاشة LCD، تتشارجا بالـ USB، وتجي بـ 8 أمشاط وفرشاية.",
+   "شفرات دقيقة: قصّة نظيفة للشعر واللحية",
+   "شاشة LCD: تشوف فيها البيلة والسرعة",
+   "تتشارجا بالـ USB: بلا ما تحتاج بريز خاصة",
+   "8 أمشاط: من 1.5 لـ 18 ملم",
+   "التوصيل بلاش: لكل الولايات"
+  ],
+  "dfr": [
+   "Tondeuse professionnelle VGR 005 pour cheveux et barbe. Lames précises, écran LCD, rechargeable USB, livrée avec 8 sabots et une brosse.",
+   "Lames précises: Coupe nette cheveux et barbe",
+   "Écran LCD: Batterie et vitesse",
+   "Rechargeable USB: Sans prise spéciale",
+   "8 sabots: De 1,5 à 18 mm",
+   "Livraison offerte: Dans les 24 gouvernorats"
+  ],
+  "img": "assets/vgr005-poster.jpg",
+  "imgs": [
+   "assets/vgr005-poster.jpg"
+  ],
+  "thumb": "assets/vgr005-poster-sm.jpg"
+ }
+]
