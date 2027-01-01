@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>(function(){var m=location.pathname.match(/^\/([a-z0-9_-]+)\/?(index\.html)?$/i);if(m&&m[1]!=='index.html'&&m[1]!=='admin'&&history.replaceState){try{history.replaceState(null,'','/'+location.search+'#'+m[1].toLowerCase())}catch(e){}}})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Smart Deal TN</title>
 <meta name="theme-color" content="#111111">
@@ -423,7 +424,7 @@ const refresh=()=>{const t=T(),P=PR[cur],sel=SEL[cur],o=P.offers[sel],q=QTY[cur]
 const px=(ev,d,o)=>{const go=()=>{try{window.fbq&&fbq('track',ev,d,o)}catch(e){}};(window.__pxReady||Promise.resolve()).then(go,go)};
 const pxd=id=>{const o=PR[id].offers[SEL[id]],q=QTY[id]||1;return{content_ids:[PR[id].page],content_name:L.ar.p[id].name,content_type:'product',value:o.p*q+PR[id].ship,currency:'TND',num_items:o.q*q}};
 let pxIC=false;
-const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#order')){location.hash=PR[cur].page;return}if(keep!==true)return;h=PR[cur].page}
+const route=keep=>{let h=location.hash.slice(1).split(/[?&]/)[0]||'home';if(h==='order'){if(!$('#order')){location.hash=PR[cur].page;return}if(keep!==true)return;h=PR[cur].page}
  const isP=!!PID[h];if(isP)cur=PID[h];if(h!=='merci'&&!isP)h='home';
  const y=window.scrollY;$('#app').innerHTML=isP?V.prod(cur):V[h]();window.scrollTo(0,keep===true?y:0);
  const stk=$('#stk');stk.classList.toggle('show',isP);document.body.classList.toggle('has-stk',isP);stk.style.visibility='';
