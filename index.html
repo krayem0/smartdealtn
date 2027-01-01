@@ -71,6 +71,7 @@ header{position:sticky;top:0;z-index:30;background:#111;color:#fff}
 .card:hover{box-shadow:0 10px 24px -12px rgba(0,0,0,.25);transform:translateY(-2px)}
 .card .im{position:relative;aspect-ratio:1;background:#fff}
 .card .im img{width:100%;height:100%;object-fit:contain}
+.card.out img{filter:grayscale(1);opacity:.6}.tag.outt{background:#c0392b;color:#fff}.soldout{background:#fff;border:2px solid #c0392b;border-radius:var(--r);padding:16px;margin-top:20px;text-align:center}.soldout b{display:block;color:#c0392b;font-size:20px;margin-bottom:6px}
 .tag{position:absolute;top:8px;inset-inline-start:8px;background:var(--or);color:#141414;font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px}
 .tag.free{background:var(--ok);color:#fff}
 .card .cb{display:flex;flex-direction:column;gap:4px;padding:10px 12px 12px;flex:1}
@@ -241,7 +242,7 @@ ar:{cur:'د.ت',lng:'FR',lngAl:'Version française',callAl:'كلّمنا',top:'L
  trust:'عندك الحق تحل coulis قبل ما تخلص',detH:'علاش تاخذها؟',
  f:{n:'الإسم واللقب',nE:'اكتب إسمك',t:'النومرو',tP:'مثلا 22 123 456',tE:'نومرو تونسي فيه 8 أرقام',g:'الولاية',gP:'اختار الولاية',gE:'اختار الولاية',a:'العنوان',aP:'المدينة، النهج، علامة قريبة',aE:'اكتب العنوان'},
  sum:['السوم','التوصيل','المجموع'],free:'بلاش',
- thx:n=>`يعطيك الصحّة ${n}!`,qtyL:'الكمية',keepNum:'خبّي نومرو الطلبية هذا، كان تحب تسأل علاها.',revH:'آراء الحرفاء',got:'توصلنا طلبك',call:p=>'باش نكلّموك باش نأكّدو قبل ما نبعثو.',home:'رجوع للستور',sendErr:`ما تبعثش الطلب، عاود ولّا كلّمنا على ${PHONE}.`,sending:'نبعثو في الطلب...',okDemo:'نسخة تجريبية: الطلب هذا ما تبعث لحتى حد.',
+ thx:n=>`يعطيك الصحّة ${n}!`,outT:'وفات',outH:'وفات توّا',outP:`يرجع قريب. كلّمنا على ${PHONE} باش نعلموك.`,qtyL:'الكمية',keepNum:'خبّي نومرو الطلبية هذا، كان تحب تسأل علاها.',revH:'آراء الحرفاء',got:'توصلنا طلبك',call:p=>'باش نكلّموك باش نأكّدو قبل ما نبعثو.',home:'رجوع للستور',sendErr:`ما تبعثش الطلب، عاود ولّا كلّمنا على ${PHONE}.`,sending:'نبعثو في الطلب...',okDemo:'نسخة تجريبية: الطلب هذا ما تبعث لحتى حد.',
  ftTag:'سلعة مختارة، أسوام واضحة، وتخلّص كي توصلك. من الجم لكل تونس.',ftProd:'المنتوجات',ftCt:'تواصل معانا',phone:'التليفون:',fb:'Facebook: Smart Deal TN',ftDemo:'نسخة تجريبية للتصميم: الطلبات هوني ما تتبعث لحتى حد.',
  gov:['تونس','أريانة','بن عروس','منوبة','نابل','زغوان','بنزرت','باجة','جندوبة','الكاف','سليانة','سوسة','المنستير','المهدية','صفاقس','القيروان','القصرين','سيدي بوزيد','قابس','مدنين','تطاوين','قفصة','توزر','قبلي'],
  p:{cam:{name:'كاميرا فايك بالطاقة الشمسية',tag:'4 بـ 100 د.ت',
@@ -288,7 +289,7 @@ fr:{cur:'DT',lng:'ع',lngAl:'النسخة بالعربي',callAl:'Appelez-nous',
  trust:'Vous pouvez ouvrir le colis avant de payer',detH:'Pourquoi la choisir ?',
  f:{n:'Nom et prénom',nE:'Indiquez votre nom',t:'Téléphone',tP:'ex. 22 123 456',tE:'Numéro tunisien à 8 chiffres',g:'Gouvernorat',gP:'Choisissez',gE:'Choisissez le gouvernorat',a:'Adresse',aP:'Ville, rue, repère proche',aE:'Indiquez l’adresse'},
  sum:['Prix','Livraison','Total'],free:'Offerte',
- thx:n=>`Merci ${n} !`,qtyL:'Quantité',keepNum:'Gardez ce numéro de commande si vous avez une question.',revH:'Avis clients',got:'Votre commande est bien reçue',call:p=>'On vous appelle pour confirmer avant l’envoi.',home:'Retour à la boutique',sendErr:`La commande n’est pas partie. Réessayez ou appelez le ${PHONE}.`,sending:'Envoi en cours...',okDemo:'Version de démonstration : cette commande n’a été envoyée à personne.',
+ thx:n=>`Merci ${n} !`,outT:'Épuisé',outH:'Épuisé pour le moment',outP:`Bientôt de retour. Appelez-nous au ${PHONE}.`,qtyL:'Quantité',keepNum:'Gardez ce numéro de commande si vous avez une question.',revH:'Avis clients',got:'Votre commande est bien reçue',call:p=>'On vous appelle pour confirmer avant l’envoi.',home:'Retour à la boutique',sendErr:`La commande n’est pas partie. Réessayez ou appelez le ${PHONE}.`,sending:'Envoi en cours...',okDemo:'Version de démonstration : cette commande n’a été envoyée à personne.',
  ftTag:'Des produits choisis, des prix clairs, et vous payez à la réception. Depuis El Jem, partout en Tunisie.',ftProd:'Produits',ftCt:'Contact',phone:'Téléphone :',fb:'Facebook : Smart Deal TN',ftDemo:'Version de démonstration : les commandes ne sont envoyées à personne.',
  gov:['Tunis','Ariana','Ben Arous','Manouba','Nabeul','Zaghouan','Bizerte','Béja','Jendouba','Le Kef','Siliana','Sousse','Monastir','Mahdia','Sfax','Kairouan','Kasserine','Sidi Bouzid','Gabès','Médenine','Tataouine','Gafsa','Tozeur','Kébili'],
  p:{cam:{name:'Caméra factice solaire',tag:'4 pour 100 DT',
@@ -337,7 +338,7 @@ const PR={
  vgr:{page:'clipper',img:'assets/vgr005-poster-sm.jpg',ship:0,def:0,media:['assets/vgr005-poster.jpg'],offers:[{q:1,p:80}]}
 };
 const PID={camera:'cam',shaver:'shv',heat:'hp',hair:'hair',fountain:'ftn',heater:'htr',console:'g5',clipper:'vgr'};
-const QMAX=10,QTY={};
+const QMAX=10,QTY={};let API=false;
 const SEL={cam:3,shv:0,hp:0,hair:0,ftn:0,htr:0,g5:0,vgr:0};
 const IC={truck:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',check:'<path d="m5 12 5 5 9-10"/>',arrow:'<path d="m9 6 6 6-6 6"/>',phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/>',shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'};
 const ic=(n,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
@@ -362,7 +363,7 @@ const shell=()=>{const t=T(),h=document.documentElement;h.lang=lang;h.dir=lang==
 <div><b>${t.ftCt}</b><a href="${TELH}">${t.phone} ${TEL}</a><a href="${FB}" target="_blank" rel="noopener">${t.fb}</a></div></div>${ORDER_URL?'':`<p class="demo">${t.ftDemo}</p>`}`};
 
 const faqHTML=()=>`<div class="faq">${T().faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
-const card=id=>{const t=T(),P=PR[id],x=t.p[id];return `<a class="card" href="#${P.page}"><div class="im"><img src="${P.img}" alt="${x.name}" loading="lazy"><span class="tag${P.ship?'':' free'}">${x.tag}</span></div>
+const card=id=>{const t=T(),P=PR[id],x=t.p[id];return `<a class="card${P.out?' out':''}" href="#${P.page}"><div class="im"><img src="${P.img}" alt="${x.name}" loading="lazy">${P.out?`<span class="tag outt">${t.outT}</span>`:(x.tag?`<span class="tag${P.ship?'':' free'}">${x.tag}</span>`:'')}</div>
 <div class="cb"><h3>${x.name}</h3><div class="pr">${P.was?`<s class="was">${dt(P.was)}</s> `:''}${dt(P.offers[0].p)}</div><div class="dl${P.ship?'':' free'}">${t.ship(P.ship)}</div><div class="cod">${t.cod}</div><div class="go"><span>${t.orderBtn}</span></div></div></a>`};
 
 const sumHTML=(p,sh)=>{const t=T(),m=t.sum;return `<div><span>${m[0]}</span><span>${dt(p)}</span></div><div><span>${m[1]}</span><span${sh?'':' class="fr"'}>${sh?dt(sh):t.free}</span></div><div class="tot"><span>${m[2]}</span><span>${dt(p+sh)}</span></div>`};
@@ -397,7 +398,7 @@ ${revHTML(id)}
 <h2 class="h3">${t.faqH}</h2>${faqHTML()}
 </div></div></div>`},
 
-merci(){if(!last)return V.home();const t=T(),l=last,x=t.p[l.p]||t.p.cam,P=PR[l.p]||PR.cam;return `<div class="wrap"><div class="ok"><div class="ic">${ic('check')}</div>
+merci(){if(!last)return V.home();const t=T(),l=last,k0=PR[l.p]?l.p:Object.keys(PR)[0],x=t.p[k0],P=PR[k0];return `<div class="wrap"><div class="ok"><div class="ic">${ic('check')}</div>
 <h1>${t.thx(esc(String(l.name).split(' ')[0]))}</h1><p style="margin:0">${t.got}</p><div class="num">${esc(l.num)}</div>
 <p style="margin:0">${t.call(`<b dir="ltr">${esc(l.tel.replace(/(\d\d)(\d{3})(\d{3})/,'$1 $2 $3'))}</b>`)}</p>
 <div class="sum"><div><b>${x.name}${(l.q||1)>1?' ×'+l.q:''}</b><span>${P.offers.length>1?t.offT[l.o]:''}</span></div>${sumHTML(l.price,l.ship)}<div style="color:var(--mut)">${esc(t.gov[l.gi]||'')} · ${esc(l.addr)}</div></div>
@@ -421,6 +422,7 @@ const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#
  const y=window.scrollY;$('#app').innerHTML=isP?V.prod(cur):V[h]();window.scrollTo(0,keep===true?y:0);
  const stk=$('#stk');stk.classList.toggle('show',isP);document.body.classList.toggle('has-stk',isP);stk.style.visibility='';
  if(!isP)return;
+ if(PR[cur].out){const o=$('#order');if(o)o.outerHTML=`<div class="soldout" id="order"><b>${T().outH}</b>${T().outP}</div>`;stk.classList.remove('show');document.body.classList.remove('has-stk');return}
  refresh();const id=cur;
  if(keep!==true){px('ViewContent',pxd(id));pxIC=false}
  const qs=d=>{QTY[id]=Math.min(QMAX,Math.max(1,(QTY[id]||1)+d));refresh()};$('#qm')&&$('#qm').addEventListener('click',()=>qs(-1));$('#qp')&&$('#qp').addEventListener('click',()=>qs(1));
@@ -439,10 +441,11 @@ const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#
   const t=T(),x=L.ar.p[id],b=$('#cb'),old=b.textContent;b.disabled=true;b.textContent=t.sending;
   const err=$('#oerr');err&&err.remove();
   /* الطلبية تتحسب مبعوثة كي يوصل واحد من الزوز: الـ Sheet ولّا الإيمايل. وما تقعدش تستنّى أكثر من 15 ثانية */
-  let fin=false;const win=()=>{if(!fin){fin=true;clearTimeout(tm);done(true)}};
+  let fin=false,tm=null;const win=()=>{if(!fin){fin=true;clearTimeout(tm);done(true)}};
   const lose=()=>{if(fin)return;fin=true;b.disabled=false;b.textContent=old;b.insertAdjacentHTML('afterend',`<p id="oerr" class="err" role="alert">${t.sendErr}</p>`)};
   let pend=(SHEET_URL?1:0)+1;const fail=()=>{if(--pend<=0)lose()};
-  const tm=setTimeout(lose,15000);
+  const legacy=()=>{
+  tm=setTimeout(lose,15000);
   const tf=(u,o,ms)=>{const c=window.AbortController?new AbortController():null;if(c){o.signal=c.signal;setTimeout(()=>c.abort(),ms)}return fetch(u,o)};
   if(SHEET_URL){try{tf(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({num:last.num,product:x.name,offer:offTxt,price:last.price,ship:last.ship,total:last.price+last.ship,name:last.name,tel:last.tel,gov:L.ar.gov[last.gi]||'',addr:last.addr})},14000).then(win,fail)}catch(e){fail()}}
   try{tf(ORDER_URL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
@@ -451,13 +454,37 @@ const route=keep=>{let h=location.hash.slice(1)||'home';if(h==='order'){if(!$('#
    'السوم':`${last.price} د.ت`,'التوصيل':last.ship?`${last.ship} د.ت`:'بلاش','المجموع':`${last.price+last.ship} د.ت`,
    'الإسم':last.name,'النومرو':last.tel,'الولاية':L.ar.gov[last.gi]||'','العنوان':last.addr})},14000)
   .then(r=>{if(!r.ok)throw 0;return r.json().catch(()=>({}))}).then(j=>{if(j&&(j.success===false||j.success==='false'))throw 0;win()})
-  .catch(fail)}catch(e){fail()}});
+  .catch(fail)}catch(e){fail()}};
+  if(API){const c=window.AbortController?new AbortController():null;c&&setTimeout(()=>c.abort(),10000);
+   fetch('/api/order',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({num:last.num,name:last.name,tel:last.tel,gov:L.ar.gov[last.gi]||'',addr:last.addr,items:[{id,o:SEL[id],qty:q}]}),signal:c?c.signal:undefined})
+   .then(r=>r.json().then(j=>{if(!r.ok||!j.ok)throw 0;if(j.total!=null){last.price=+j.total-last.ship}win()})).catch(()=>{if(!fin)legacy()})}
+  else legacy()});
  if('IntersectionObserver' in window){new IntersectionObserver(es=>{for(const x of es)stk.style.visibility=x.isIntersecting?'hidden':'visible'}).observe(f)}
 };
 const setLang=l=>{lang=l;try{localStorage.setItem('sd_lang',l)}catch(e){}shell();route(true);const b=$('#lng');b&&b.focus({preventScroll:true})};
 document.addEventListener('click',e=>{if(e.target.closest('#lng'))setLang(lang==='ar'?'fr':'ar');
  if(e.target.closest('#stkb')){e.preventDefault();const o=$('#order');o&&o.scrollIntoView({behavior:'smooth'});setTimeout(()=>{const n=$('#order [name=n]');n&&n.focus({preventScroll:true})},400)}});
+/* المنتوجات من الأدمين (Sheet). كان ما جاوبش، يقعدو المنتوجات اللي فوق */
+const applyProducts=list=>{if(!Array.isArray(list)||!list.length)return false;
+ const parseFeat=a=>(a||[]).slice(1).map(l=>{const i=l.indexOf(':');return i>0?[l.slice(0,i).trim(),l.slice(i+1).trim()]:[l,'']});
+ const np={},na={},nf={},pid={},sel={};
+ for(const p of list){if(!p||!p.id||!p.ar||!p.price)continue;const id=p.id,imgs=(p.imgs&&p.imgs.length?p.imgs:[p.img]).filter(Boolean);if(!imgs.length)continue;
+  const offers=(p.offers&&p.offers.length>1)?p.offers.map(o=>({q:o.q,p:o.p,best:o.best?1:0})):[{q:1,p:p.price}];
+  np[id]={page:id,img:p.thumb||imgs[0],ship:+p.ship||0,def:offers.length>1?(p.def||0):0,was:p.old||0,media:imgs,offers,out:!!p.out};
+  const ar=p.dar||[],fr=(p.dfr&&p.dfr.length?p.dfr:ar);
+  na[id]={name:p.ar,tag:p.tag||'',alts:[p.ar],desc:ar[0]||'',feat:parseFeat(ar)};
+  nf[id]={name:p.fr||p.ar,tag:p.tagfr||p.tag||'',alts:[p.fr||p.ar],desc:fr[0]||'',feat:parseFeat(fr)};
+  pid[id]=id;sel[id]=np[id].def;}
+ if(!Object.keys(np).length)return false;
+ for(const o of [PR,L.ar.p,L.fr.p,PID,SEL])for(const k of Object.keys(o))delete o[k];
+ Object.assign(PR,np);Object.assign(L.ar.p,na);Object.assign(L.fr.p,nf);Object.assign(PID,pid);Object.assign(SEL,sel);
+ cur=Object.keys(PR)[0];return true};
+try{const c=JSON.parse(localStorage.getItem('sd_prod')||'null');if(c&&Date.now()-c.at<7*864e5)applyProducts(c.list)}catch(e){}
 addEventListener('hashchange',route);shell();route();
+if(window.fetch){const ac=window.AbortController?new AbortController():null;ac&&setTimeout(()=>ac.abort(),8000);
+ fetch('/api/products',ac?{signal:ac.signal}:{}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(list=>{
+  if(applyProducts(list)){API=true;try{localStorage.setItem('sd_prod',JSON.stringify({at:Date.now(),list}))}catch(e){}
+   const fo=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#order');if(!fo){shell();route(true)}}}).catch(()=>{})}
 }
 </script>
 </body>
